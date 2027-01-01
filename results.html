@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Results &amp; Winners 2018–2026 | The Tightlined Slam</title>
+  <meta name="description" content="Winners, team champions and recaps from every Tightlined Slam since 2018, including the 2026 results for striped bass, bluefish, false albacore and bonito." />
+  <link rel="canonical" href="https://www.tightlinedslam.com/results.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="The Tightlined Slam" />
+  <meta property="og:url" content="https://www.tightlinedslam.com/results.html" />
+  <meta property="og:title" content="Results &amp; Winners 2018–2026 | The Tightlined Slam" />
+  <meta property="og:description" content="Winners, team champions and recaps from every Tightlined Slam since 2018, including the 2026 results for striped bass, bluefish, false albacore and bonito." />
+  <meta property="og:image" content="https://www.tightlinedslam.com/images/hero-results.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" type="image/png" href="images/slam-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Playfair+Display+SC:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Karla:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/site.css" />
+</head>
+<body>
+
+
+<!-- ═══ NAV ══════════════════════════════════════════════ -->
+<nav id="main-nav">
+  <a href="index.html" class="nav-logo">
+    <img src="images/slam-logo.png" alt="Tightlined Slam" onerror="this.style.display='none'" />
+    <div class="nav-logo-text">
+      <div class="l1">The Tightlined Slam</div>
+      <div class="l2">Western Long Island Sound</div>
+    </div>
+  </a>
+  <ul class="nav-links" id="nav-links">
+    <li><a href="mission.html">Mission</a></li>
+    <li><a href="fishing.html">The Fishing</a></li>
+    <li><a href="rules.html">Rules</a></li>
+    <li><a href="block-party.html">Block Party</a></li>
+    <li><a href="raffle.html">Raffle &amp; Auction</a></li>
+    <li><a href="sponsors.html">Sponsors</a></li>
+    <li><a href="results.html" aria-current="page">Results</a></li>
+    <li><a href="register.html" class="nav-reg">Register</a></li>
+  </ul>
+  <div class="hamburger" id="ham"><span></span><span></span><span></span></div>
+</nav>
+
+<!-- ═══ MOBILE MENU ══════════════════════════════════════ -->
+<div class="mob-menu" id="mob-menu" role="dialog" aria-label="Site menu">
+  <button class="mob-close" id="mob-close" aria-label="Close menu">✕</button>
+  <a href="mission.html">Mission</a>
+  <a href="fishing.html">The Fishing</a>
+  <a href="rules.html">Rules</a>
+  <a href="block-party.html">Block Party</a>
+  <a href="raffle.html">Raffle &amp; Auction</a>
+  <a href="sponsors.html">Sponsors</a>
+  <a href="results.html" aria-current="page">Results</a>
+  <a href="register.html" class="mob-reg">Register →</a>
+</div>
+
+<div id="page-results" class="page active">
+<div class="page-hero" style="position:relative;overflow:hidden;">
+  <img loading="lazy" src="images/hero-results.jpg" alt="" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.18;pointer-events:none;" onerror="this.style.display='none'" />
+  <div class="page-hero-inner">
+    <div class="kicker"><div class="dash"></div>Tournament History</div>
+    <h1>Results</h1>
+    <p class="sub">Nine years on the water. Browse past tournament results and full narratives by year below.</p>
+  </div>
+</div>
+
+<div class="year-tabs" id="year-tabs">
+  <button class="ytab active" data-year="2026">2026</button>
+  <button class="ytab" data-year="2025">2025</button>
+  <button class="ytab" data-year="2024">2024</button>
+  <button class="ytab" data-year="2023">2023</button>
+  <button class="ytab" data-year="2022">2022</button>
+  <button class="ytab" data-year="2021">2021</button>
+  <button class="ytab" data-year="2020">2020</button>
+  <button class="ytab" data-year="2019">2019</button>
+  <button class="ytab" data-year="2018">2018</button>
+</div>
+
+<section class="section bg-white">
+  <div class="wrap">
+
+<style>
+  .yr-block { margin-bottom:4px; }
+  .yr-toggle {
+    width:100%; display:flex; align-items:center; justify-content:space-between;
+    background:var(--navy); border:none; padding:20px 28px; cursor:pointer;
+    text-align:left; transition:background 0.2s;
+  }
+  .yr-toggle:hover { background:var(--navy2); }
+  .yr-toggle-left { display:flex; align-items:center; gap:20px; }
+  .yr-num {
+    font-family:var(--fsc); font-size:1.6rem; font-weight:700;
+    color:var(--white); letter-spacing:0.04em;
+  }
+  .yr-ord {
+    font-family:var(--fb); font-size:0.72rem; font-weight:600;
+    letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.45);
+  }
+  .yr-arrow {
+    font-size:0.9rem; color:var(--lime); transition:transform 0.25s;
+  }
+  .yr-body {
+    background:var(--white); border:1px solid var(--cloud); border-top:none;
+    padding:40px 40px 48px;
+  }
+  .results-narrative {
+    background:var(--paper); border-left:3px solid var(--lime);
+    padding:20px 24px; margin-bottom:0;
+    font-family:var(--fb); font-size:0.93rem; color:var(--slate); line-height:1.8;
+  }
+  @media(max-width:768px) {
+    .yr-body { padding:24px 20px; }
+    .yr-body .data-table { font-size:0.78rem; display:block; overflow-x:auto; }
+    .yr-body [style*="grid-template-columns:1fr 1fr"] { grid-template-columns:1fr !important; }
+  }
+</style>
+
+    <div class="yr-block" id="yr-2026">
+      <button class="yr-toggle" onclick="toggleYear('2026')" aria-expanded="true">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2026</span>
+          <span class="yr-ord">9th Annual · October 16–18, 2026</span>
+        </div>
+        <span class="yr-arrow" id="arr-2026">▲</span>
+      </button>
+      <div class="yr-body" id="body-2026" style="display:block">
+        <div class="results-narrative"><p>Cold, windy conditions again, and without question the most interesting year in terms of results. Stripers were available throughout the tournament range, but many were below the 50cm qualifying length. Not one qualifying bluefish came to hand, by fly or conventional, and the albies never really made their way into the Western Sound.</p>
+<p style="margin-top:12px;">Bonito showed themselves frequently but only fleetingly, and just two boats, Pair Pressure and L&amp;S, managed to land them. Lou and Steve landed three on Saturday. Ed Janiga found the only one of the day on Sunday, making him the only fly angler with a bonito.</p>
+<p style="margin-top:12px;">On striped bass, Logan Williams landed 80cm and 84cm fish early Saturday and led the fly category wire to wire. Ryan Joyce started Sunday 4cm back and took the conventional title with a 90cm bass as the sun came up. Steve Gannon was the only angler to land more than one species, and Lou and Steve became the second repeat champions of the Tightlined Slam.</p></div>
+
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Fish</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Steve Gannon</td><td>L&amp;S</td><td>Bass 88cm · Bonito 60.5cm</td></tr>
+              </tbody>
+            </table>
+            <p style="color:var(--slate);font-size:0.85rem;margin-top:10px;font-style:italic;">Steve was the only angler to land more than one species, so no fly slam was awarded.</p>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>L&amp;S</td><td>Lou Gordon &amp; Steve Gannon</td><td>207cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Ryan Joyce (Left Twix)</td><td>2 fish · 159cm</td></tr>
+                <tr class="winner"><td>Bluefish</td><td>—</td><td>None landed</td></tr>
+                <tr class="winner"><td>Hard Tails</td><td>Steve Gannon (L&amp;S)</td><td>2 bonito</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Logan Williams (Scouting Outing)</td><td>2 fish · 164cm</td></tr>
+                <tr class="winner"><td>Bluefish</td><td>—</td><td>None landed</td></tr>
+                <tr class="winner"><td>Hard Tails</td><td>Ed Janiga (Pair Pressure)</td><td>1 bonito · 56cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2025">
+      <button class="yr-toggle" onclick="toggleYear('2025')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2025</span>
+          <span class="yr-ord">8th Annual · October 11–12, 2025</span>
+        </div>
+        <span class="yr-arrow" id="arr-2025">▼</span>
+      </button>
+      <div class="yr-body" id="body-2025" style="display:none">
+        <div class="results-narrative"><p>2025 once again marked tough conditions, with a nor'easter bearing down on the Sound Sunday. With that said, Saturday morning provided light winds and fishy conditions, and teams were able to make moves and take advantage. All-in, 34 qualifying striped bass (just off last year's 38), 10 qualifying bluefish (a far cry from last year's 44) and 14 Atlantic bonito (up from 11 last year) were registered. No confirmed sightings of albies, despite a few being caught the day before the tournament.</p>
+<p style="margin-top:12px;">Saturday saw most boats go looking for hardtails early, with all bonito caught during the incoming tide — most on the Long Island side. The striped bass fishing was spread out, with a few boats finding tons of smaller fish, but just a few larger fish being registered.</p>
+<p style="margin-top:12px;">The field of anglers continues to strengthen, and winning this tournament each year becomes more and more difficult. We extend well-deserved congratulations to all the winners this year.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Fish</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Peter Radman</td><td>Naut A Byte</td><td>Bass 90cm · Blue 64cm · Bonito 53cm</td><td>207cm</td></tr>
+                <tr><td>2nd</td><td>Lou Gordon</td><td>L&amp;S</td><td>Bass 50.5cm · Blue 58.5cm · Bonito 56cm</td><td>164.5cm</td></tr>
+                <tr><td>3rd</td><td>Tom O'Connor</td><td>Darkstar</td><td>Bass 96cm · Blue 70cm</td><td>166cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Individual Slam — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Fish</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Jeff Erdmann</td><td>Cheeky (w/ Capt. Ian Devlin)</td><td>Bass 70cm · Bonito 59cm</td><td>129cm</td></tr>
+                <tr><td>2nd</td><td>Capt. Jeff Northrop</td><td>—</td><td>Bass 75cm · Blue 50cm</td><td>125cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>L&amp;S</td><td>Lou Gordon &amp; Steve Gannon</td><td>289cm</td></tr>
+                <tr><td>2nd</td><td>Naut A Byte</td><td>Peter Radman, Will Moreau</td><td>287cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Dave Stefan</td><td>2 fish · 139cm</td></tr>
+                <tr><td>Bluefish</td><td>Tom O'Connor (Darkstar)</td><td>80cm</td></tr>
+                <tr><td>Hard Tails</td><td>Will Moreau</td><td>6 of 14 bonito</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Jeff Erdmann (Cheeky)</td><td>2 fish · 135cm</td></tr>
+                <tr><td>Bluefish</td><td>Rob Longsworth (Hot and Bothered)</td><td>66cm</td></tr>
+                <tr><td>Hard Tails</td><td>Jeff Erdmann</td><td>2 bonito on fly</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>        <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:32px;">
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-001.jpg" alt="2025 Individual Slam Results - Spin" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-002.jpg" alt="2025 Individual Slam Results - Fly" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-003.jpg" alt="2025 Tournament" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-004.jpg" alt="2025 Species Results" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-005.jpg" alt="2025 Tournament" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+          <figure style="margin:0;overflow:hidden;border-radius:2px;"><img loading="lazy" src="images/results-2025-006.jpg" alt="Team L&S" style="width:100%;display:block;" onerror="this.style.display='none';this.parentElement.style.background='#1e3a52';this.parentElement.style.minHeight='180px';this.parentElement.style.display='flex';this.parentElement.style.alignItems='center';this.parentElement.style.justifyContent='center';this.parentElement.insertAdjacentHTML('beforeend','<span style=\'font-family:sans-serif;font-size:0.6rem;font-weight:600;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.35);\'>'+this.src.split('/').pop()+'</span>')" /></figure>
+        </div>
+        
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2024">
+      <button class="yr-toggle" onclick="toggleYear('2024')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2024</span>
+          <span class="yr-ord">7th Annual · October 2024</span>
+        </div>
+        <span class="yr-arrow" id="arr-2024">▼</span>
+      </button>
+      <div class="yr-body" id="body-2024" style="display:none">
+        <div class="results-narrative"><p>The 2024 Tightlined Slam marked the deepest field to-date, with 29 teams of anglers battling winds to register 38 qualifying striped bass, 44 qualifying bluefish and 11 Atlantic bonito. While nobody landed any false albacore, they were spotted and a couple were hooked in big seas on Saturday.</p>
+<p style="margin-top:10px;">With all four species available, a few boats pushed offshore Saturday despite heavy westerly winds, while most focused on striped bass and bluefish in protected areas. Only two boats caught bonito on Saturday. Sunday morning brought a surprise showing of bonito tight to the CT coast — 3 more boats landing hard tails to round out the weekend.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Fish</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Gerald Berrafati</td><td>The Little Fish</td><td>Blue 77.5cm · Bass 58cm · Bonito 52cm</td><td>187.5cm</td></tr>
+                <tr><td>2nd</td><td>Dave Ingraham</td><td>Gary Yamamoto</td><td>Bonito 56cm · Bass 50cm · Blue 52cm</td><td>158cm</td></tr>
+                <tr><td>3rd</td><td>Brian Weiss</td><td>Scouting Outing</td><td>Blue &amp; Bass</td><td>145cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Individual Slam — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Fish</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Max Kantor (w/ Capt. Mike Platt)</td><td>Bass 73.5cm · Blue 67cm</td><td>140.5cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Skiff Division Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Boat</th><th>Angler</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Heron</td><td>Matt Frasca</td><td>Bass &amp; Bonito — only sub-20ft boat landing 2 species</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Scouting Outing</td><td>Robb Vossler, Brian Weiss, Matt Pesce</td><td>391cm</td></tr>
+                <tr><td>2nd</td><td>The Little Fish</td><td>—</td><td>—</td></tr>
+                <tr><td>3rd</td><td>Gary Yamamoto</td><td>—</td><td>—</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Brad Berk (Team Hudson)</td><td>2 fish · 163cm (largest: 90.5cm)</td></tr>
+                <tr><td>Bluefish</td><td>Gerald Berrafati (The Little Fish)</td><td>2 fish · 154cm</td></tr>
+                <tr><td>Hard Tails</td><td>Oliver Radwan (The Little Fish)</td><td>2 bonito · 106cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Charlie Erdmann (w/ Capt. Ian Devlin)</td><td>2 fish · 160cm</td></tr>
+                <tr><td>Bluefish</td><td>Max Kantor</td><td>2 fish · 117cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2023">
+      <button class="yr-toggle" onclick="toggleYear('2023')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2023</span>
+          <span class="yr-ord">6th Annual · October 2023</span>
+        </div>
+        <span class="yr-arrow" id="arr-2023">▼</span>
+      </button>
+      <div class="yr-body" id="body-2023" style="display:none">
+        <div class="results-narrative"><p>Despite some rain on Saturday and breeze on Sunday, more than 25 teams targeted striped bass, bluefish and hardtails in the Western Sound. While albies were present, only a couple were landed by the field. This was also the first year using IGFA world-record length rulers, with results recorded in centimeters for standardized measuring.</p>
+<p style="margin-top:10px;">2023 marked the highest fly participation to date, with more than half the teams registering fish on fly. The bluefish division was exceptionally close — three anglers finished within approximately one inch of each other. The Eastern Sound tournament also ran for a second year.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Matt Quinlan</td><td>Far Right Twix</td><td>176cm (Bass 93cm · Blue 83cm)</td></tr>
+                <tr><td>2nd</td><td>Justin Calamari</td><td>Porgy Picatta</td><td>165cm</td></tr>
+                <tr><td>3rd</td><td>Stephen Arcamone</td><td>ASMW</td><td>158cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Individual Slam — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Winner</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Jeff Erdmann</td><td>154cm (Blue &amp; Bass)</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Team Champion — Western Sound</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Team</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Endorfin (Fairfield)</td><td>373cm (Bass 150 · Blue 159 · Albie)</td></tr>
+                <tr><td>2nd</td><td>Little Fish</td><td>271cm (all 3 species)</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Eastern Sound — Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Sea Fox (Kyle &amp; Chase Freiman)</td><td>2 bass · 2 blues · 2 albies · 480cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Matt Quinlan (Far Right Twix)</td><td>93cm + 90cm — two largest bass in the tournament</td></tr>
+                <tr><td>Bluefish</td><td>Stephen Arcamone (ASMW)</td><td>169cm (won by &lt;1cm)</td></tr>
+                <tr><td>Hard Tails</td><td>Gerry Berrafati (Little Fish)</td><td>Albie 68cm</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Logan Williams (Light Bite)</td><td>2 fish · 150cm</td></tr>
+                <tr><td>Bluefish</td><td>Jeff Erdmann</td><td>2 fish · 162cm</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2022">
+      <button class="yr-toggle" onclick="toggleYear('2022')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2022</span>
+          <span class="yr-ord">5th Annual · October 2022</span>
+        </div>
+        <span class="yr-arrow" id="arr-2022">▼</span>
+      </button>
+      <div class="yr-body" id="body-2022" style="display:none">
+        <div class="results-narrative"><p>With incredible weather and strong fishing, the 2022 Western Sound Slam had 26 boats and more than 90 anglers. Eight anglers landed individual slams of striped bass, bluefish and false albacore. For the first time in the five-year history, the Team Champion title was successfully defended — Team Porgy Picatta taking home first place again.</p>
+<p style="margin-top:10px;">The inaugural Eastern Sound Tournament was also held in 2022, September 30–October 2 with eight boats and 24 anglers. Despite dealing with the remnants of Hurricane Ian, every boat toughed it out and found incredible striped bass and bluefish, mostly centered around the mouth of the Connecticut River.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Steve Gannon</td><td>Porgy Picatta</td><td>102.5" (Bass 42" · Albie · Blue)</td></tr>
+                <tr><td>2nd</td><td>Joe Cipolla</td><td>Row Jimmy</td><td>85"</td></tr>
+                <tr><td>3rd</td><td>Ben Burdine</td><td>Apex Angling</td><td>82"</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Individual Slam — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Max Kantor</td><td>Light Bite Charters</td><td>92" (Bass · Blue · Albie)</td></tr>
+                <tr><td>2nd</td><td>Lucas Gillespie</td><td>Oh My FOD</td><td>64"</td></tr>
+                <tr><td>3rd</td><td>Taylor Ingraham</td><td>—</td><td>54"</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Team Champion — Western Sound</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Porgy Picatta (defending champions)</td><td>2 albies · 2 blues · 2 bass · 190"</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Steve Gannon (Porgy Picatta)</td><td>2 fish · 73" (largest: 42")</td></tr>
+                <tr><td>Hard Tails</td><td>Ben Burdine &amp; Chase Freiman (tied)</td><td>3 albies each</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Max Kantor (Light Bite)</td><td>67"</td></tr>
+                <tr><td>Bluefish</td><td>Danny Westfield (Oh My FOD)</td><td>2 fish · 64.5"</td></tr>
+                <tr><td>Hard Tails</td><td>Max Kantor</td><td>2 albies</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Inaugural Eastern Sound — Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Far Right Twix (Matt Quinlan, Ryan Joyce)</td><td>2 bass · 2 blue · 152"</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2021">
+      <button class="yr-toggle" onclick="toggleYear('2021')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2021</span>
+          <span class="yr-ord">4th Annual · October 2021</span>
+        </div>
+        <span class="yr-arrow" id="arr-2021">▼</span>
+      </button>
+      <div class="yr-body" id="body-2021" style="display:none">
+        <div class="results-narrative"><p>Great weather in 2021, though fewer fish were registered than prior years. More than a dozen striped bass over 30" were caught, with the largest to-date at 41.5" — a tournament record. Bluefish were tougher inshore, with most larger fish found mid-Sound. Albies remained just east of the boundary line for the second straight year.</p>
+<p style="margin-top:10px;">With no hardtails landed within the tournament boundaries, the team champion and individual slam categories were awarded to the largest combined striped bass and bluefish. The race for Team Champion came down to less than half an inch — the closest finish in tournament history to that point.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Chase Freiman</td><td>67.5" (Bass 39" · Blue 28.5")</td></tr>
+                <tr><td>2nd</td><td>Nick Collins</td><td>67"</td></tr>
+                <tr><td>3rd</td><td>Mat Digiovanna</td><td>64.5"</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Nick Miller (Darkstar)</td><td>74.25" — largest: 41.5" (tournament record)</td></tr>
+                <tr><td>Bluefish</td><td>Mat Digiovanna</td><td>62"</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Pat Fowler (Compleat Angler, w/ Capt. Mike Platt)</td><td>52.5"</td></tr>
+              </tbody>
+            </table>
+            <p style="color:var(--mist);font-size:0.85rem;margin-top:8px;font-style:italic;">No fly slam or hard tail winners — no hardtails landed within boundaries.</p>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Porgy Picatta</td><td>James Hollyday, Justin Calamari, Stephen Corrado &amp; Mat Digiovanna</td><td>129" (2 bass · 2 blue)</td></tr>
+              </tbody>
+            </table>
+            <p style="color:var(--mist);font-size:0.85rem;margin-top:10px;font-style:italic;">Porgy Picatta edged Team Darkstar by less than half an inch in the closest team finish in tournament history.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2020">
+      <button class="yr-toggle" onclick="toggleYear('2020')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2020</span>
+          <span class="yr-ord">3rd Annual · October 2020</span>
+        </div>
+        <span class="yr-arrow" id="arr-2020">▼</span>
+      </button>
+      <div class="yr-body" id="body-2020" style="display:none">
+        <div class="results-narrative"><p>Despite beautiful weather and calm winds, difficult fishing reigned for the 2020 Tightlined Slam. With a complete lack of false albacore, the fishing focused on striped bass and bluefish. Fewer than 25 qualifying fish were submitted by the nearly 30 boats fishing. Bluefish made up the vast majority of the action, with widespread blitzes in the low 20" range. With no hardtails landed, the team champion and individual slam categories were awarded to the largest combined striped bass and bluefish.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Individual Slam — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Place</th><th>Angler</th><th>Team</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>1st</td><td>Wes Preston</td><td>No_Sheep</td><td>54"</td></tr>
+                <tr><td>2nd</td><td>William Moreau</td><td>The Chief</td><td>52.5"</td></tr>
+                <tr><td>3rd</td><td>Robb Voss</td><td>L.B.C.</td><td>51.5"</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Wes Preston (No_Sheep)</td><td>2 fish · 58.5"</td></tr>
+                <tr><td>Bluefish</td><td>Jeremy Buccolo (Double Haul)</td><td>2 fish · 59"</td></tr>
+                <tr><td>Hard Tails</td><td colspan="2">None landed</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>No_Sheep</td><td>Wes Preston, Tripp Schoff, Brad Forkner</td><td>106" (2 bass · 2 blue)</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Chad Phillips (Compleat Angler)</td><td>2 fish · 43"</td></tr>
+                <tr><td>Bluefish</td><td>Rex Messing (Charter Sauce)</td><td>2 fish · 45"</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2019">
+      <button class="yr-toggle" onclick="toggleYear('2019')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2019</span>
+          <span class="yr-ord">2nd Annual · October 2019</span>
+        </div>
+        <span class="yr-arrow" id="arr-2019">▼</span>
+      </button>
+      <div class="yr-body" id="body-2019" style="display:none">
+        <div class="results-narrative"><p>The 2019 Tightlined Slam saw solid striped bass fishing with steady action of schoolie bass and a few fish into the upper 20" range (one at 35"). Qualifying bluefish remained hard to find, though several boats located choppers up to 35". High winds made the hard tail bite difficult — only two boats landed any albies (3 fish total), while several more got into bonito (14 fish landed). Only one team landed all three qualifying species; no single angler landed all three.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Anglers</th><th>Total</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>The A-Team</td><td>Capt. Brad Berk, Chase Freiman, Arek Zenel-Walasek, John Griffin</td><td>108" (2 bass · 1 blue · 2 bonito)</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Jason Coleman (L.B.C., w/ Capt. Mike Platt)</td><td>2 fish · 58" (largest: 35")</td></tr>
+                <tr><td>Bluefish</td><td>Capt. Roger Gendron (Lighten Up)</td><td>2 fish · 50"</td></tr>
+                <tr><td>Hard Tails</td><td>Capt. Brad Berk, Arek Zenel-Walasek &amp; John Griffin (The A-Team)</td><td>3 each</td></tr>
+              </tbody>
+            </table>
+            <p style="color:var(--mist);font-size:0.85rem;margin-top:8px;font-style:italic;">No individual slams awarded.</p>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Capt. Jeff Northrup (Black Fin)</td><td>2 fish · 44.5"</td></tr>
+                <tr><td>Bluefish</td><td>Stephen Antinelli (Lighten Up)</td><td>2 fish · 62" (largest: 35")</td></tr>
+                <tr><td>Hard Tails</td><td colspan="2">None landed on fly</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="yr-block" id="yr-2018">
+      <button class="yr-toggle" onclick="toggleYear('2018')" aria-expanded="false">
+        <div class="yr-toggle-left">
+          <span class="yr-num">2018</span>
+          <span class="yr-ord">1st Annual · Inaugural · October 2018</span>
+        </div>
+        <span class="yr-arrow" id="arr-2018">▼</span>
+      </button>
+      <div class="yr-body" id="body-2018" style="display:none">
+        <div class="results-narrative"><p>The inaugural 2018 Tightlined Slam focused mainly around the arrival of false albacore, which invaded the area in numbers the week leading up to the tournament. With perfect weather for chasing these speedsters, nearly every boat landed at least one. Striped bass and bluefish, however, were much harder to come by — only one bluefish over 20" was landed, and only a couple bass to that length.</p>
+<p style="margin-top:10px;">The lack of any widespread bluefish or stripers in what should be the midst of the fall run underscored the critical importance of science-based fisheries conservation — the very mission that launched the Tightlined Slam.</p></div>
+        
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start;margin-top:32px;">
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Species Categories — Spin</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Team</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>David Cingari</td><td>Road Work Ahead</td></tr>
+                <tr><td>Bluefish</td><td>David Ingraham</td><td>Gary Yamamotos</td></tr>
+                <tr><td>Slam</td><td>Robb Voss</td><td>L.B.C.</td></tr>
+              </tbody>
+            </table>
+            <h3 style="color:var(--navy);margin-bottom:16px;margin-top:28px;">Species Categories — Fly</h3>
+            <table class="data-table">
+              <thead><tr><th>Category</th><th>Winner</th><th>Team</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Striped Bass</td><td>Scott Meador</td><td>Lighten Up</td></tr>
+                <tr><td>Bluefish</td><td>Scott Meador</td><td>Lighten Up</td></tr>
+                <tr><td>Hard Tails</td><td>Taylor Ingraham</td><td>Tightlined</td></tr>
+                <tr><td>Slam</td><td>Scott Meador</td><td>Lighten Up</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3 style="color:var(--navy);margin-bottom:16px;">Team Champion</h3>
+            <table class="data-table">
+              <thead><tr><th>Team</th><th>Note</th></tr></thead>
+              <tbody>
+                <tr class="winner"><td>Team L.B.C.</td><td>The only team to land a bonito — inaugural Tightlined Slam champions</td></tr>
+              </tbody>
+            </table>
+            <p style="color:var(--mist);font-size:0.85rem;margin-top:10px;font-style:italic;">Hard tail category had no single winner due to the number of same-size fish — a rule change followed for 2019.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="section bg-paper" style="border-top:1px solid var(--cloud);padding-top:56px;padding-bottom:56px;">
+  <div class="wrap two-col center">
+    <div>
+      <div class="kicker-label">Video Archive</div>
+      <div class="lime-rule"></div>
+      <h2 style="color:var(--navy);">Watch Past Tournaments</h2>
+      <p style="color:var(--slate);margin-top:14px;">Every Tightlined Slam produces incredible footage — the fish, the Sound, the Block Party. Our full video archive lives on Vimeo.</p>
+      <a href="https://vimeo.com/user142344653" target="_blank" class="btn-navy" style="margin-top:24px;display:inline-block;">Watch on Vimeo →</a>
+    </div>
+    <div style="background:var(--white);border:1px solid var(--cloud);padding:40px;text-align:center;">
+      <div style="font-size:2.5rem;margin-bottom:14px;opacity:0.4;">🎬</div>
+      <h3 style="color:var(--navy);margin-bottom:10px;">Tightlined Slam on Vimeo</h3>
+      <p style="font-size:0.9rem;color:var(--slate);">Full tournament recaps, species highlights, and Block Party coverage from the Slam.</p>
+      <a href="https://vimeo.com/user142344653" target="_blank" style="display:inline-block;margin-top:18px;font-family:var(--fb);font-size:0.78rem;font-weight:700;color:var(--navy);text-decoration:underline;">vimeo.com/user142344653 →</a>
+    </div>
+  </div>
+</section>
+
+<div class="cta-strip">
+  <h2>Your Name in the 2027 Results?</h2>
+  <p>Save the Date · October 8–10, 2027 (tentative). Registration for the 10th Annual Tightlined Slam opens in the coming months.</p>
+  <div class="btn-row"><a href="register.html" class="btn-lime">Register Now</a></div>
+</div>
+</div>
+
+<!-- ═══ EMAIL SIGNUP ═════════════════════════════════════ -->
+<section class="section-sm bg-navy on-dark" id="signup" style="text-align:center;border-top:3px solid var(--lime);">
+  <div class="wrap">
+    <div class="kicker-label" style="color:rgba(255,255,255,0.4);text-align:center;">Stay in the Loop</div>
+    <div class="white-rule" style="margin:0 auto 26px;"></div>
+
+    <style>
+      /* Rein in the Constant Contact widget so it sits in our layout */
+      .ctct-inline-form { max-width: 520px; margin: 0 auto; }
+      .ctct-inline-form .ctct-form-defaults,
+      .ctct-inline-form .ctct-form-wrapper,
+      .ctct-inline-form > div { padding: 24px !important; border-radius: 2px !important; }
+      /* smaller consent text and label */
+      .ctct-inline-form .ctct-form-footer,
+      .ctct-inline-form .ctct-form-footer * { font-size: 0.62rem !important; line-height: 1.45 !important; }
+      .ctct-inline-form .ctct-form-label { font-size: 0.75rem !important; }
+      .ctct-inline-form input[type="text"],
+      .ctct-inline-form input[type="email"] { padding: 10px 12px !important; }
+      .ctct-inline-form .ctct-form-button { padding: 12px 20px !important; font-size: 0.9rem !important; }
+      .ctct-inline-form .ctct-form-footer img,
+      .ctct-inline-form img[alt*="Constant Contact"] { max-width: 120px !important; height: auto !important; }
+    </style>
+
+    <!-- Begin Constant Contact Inline Form Code -->
+    <div class="ctct-inline-form" data-form-id="e9765942-700e-415d-98e3-37521b92a81c"></div>
+    <!-- End Constant Contact Inline Form Code -->
+
+    <!-- Fallback: shown only if the Constant Contact form doesn't render -->
+    <div id="signup-fallback">
+      <a href="mailto:tayloringraham@tightlined.com?subject=Add%20me%20to%20the%20Tightlined%20Slam%20list&body=Please%20add%20me%20to%20the%20Tightlined%20Slam%20update%20list." class="btn-lime">Sign Me Up</a>
+    </div>
+    <script>
+      (function () {
+        var tries = 0;
+        var timer = setInterval(function () {
+          var form = document.querySelector('.ctct-inline-form');
+          var fb = document.getElementById('signup-fallback');
+          if (form && form.children.length > 0) {      // widget rendered
+            if (fb) fb.style.display = 'none';
+            clearInterval(timer);
+          } else if (++tries > 20) {                    // ~5s, give up and keep the button
+            clearInterval(timer);
+          }
+        }, 250);
+      })();
+    </script>
+
+    <p style="font-size:0.72rem;color:rgba(255,255,255,0.35);margin-top:16px;">
+      Or email us directly at <a href="mailto:tayloringraham@tightlined.com" style="color:var(--lime);text-decoration:underline;">tayloringraham@tightlined.com</a>
+    </p>
+  </div>
+</section>
+
+
+
+<!-- ═══ SHARED FOOTER ════════════════════════════════════ -->
+<footer>
+  <div class="ft">
+    <div class="ft-top">
+      <div class="ft-brand">
+        <a href="index.html"><img loading="lazy" src="images/slam-logo.png" alt="Tightlined Slam" style="height:60px;width:auto;opacity:0.85;margin-bottom:14px;" onerror="this.style.display='none'" /></a>
+        <div class="fn">The Tightlined Slam</div>
+        <p>A fly and light tackle, catch-and-release tournament on western Long Island Sound. Operated by the Tightlined Conservation Coalition, a 501(c)(3) nonprofit.</p>
+        <span class="ft-badge">501(c)(3) Nonprofit</span>
+        <div class="ft-social">
+          <a href="https://www.instagram.com/tightlinedconservation/" target="_blank">IG</a>
+          <a href="https://www.facebook.com/tightlinedconservation/" target="_blank">FB</a>
+          <a href="https://vimeo.com/user142344653" target="_blank">VI</a>
+        </div>
+      </div>
+      <div class="ft-col"><h4>Tournament</h4><ul>
+        <li><a href="fishing.html">The Fishing</a></li>
+        <li><a href="rules.html">Rules &amp; Boundaries</a></li>
+        <li><a href="block-party.html">Block Party</a></li>
+        <li><a href="raffle.html">Raffle &amp; Auction</a></li>
+        <li><a href="register.html">Register</a></li>
+        <li><a href="results.html" aria-current="page">Results</a></li>
+      </ul></div>
+      <div class="ft-col"><h4>About</h4><ul>
+        <li><a href="mission.html">Our Mission</a></li>
+        <li><a href="sponsors.html">Sponsors</a></li>
+        <li><a href="https://www.saltwaterguidesassociation.org" target="_blank">ASGA</a></li>
+        <li><a href="https://www.tightlined.org" target="_blank">Tightlined.org</a></li>
+      </ul></div>
+      <div class="ft-col"><h4>Support</h4><ul>
+        <li><a href="https://www.zeffy.com/en-US/donation-form/for-our-fisheries" target="_blank">Donate</a></li>
+        <li><a href="sponsors.html">Become a Sponsor</a></li>
+        <li><a href="mailto:tayloringraham@tightlined.com">Contact</a></li>
+        <li><a href="#signup">Get Updates</a></li>
+      </ul></div>
+    </div>
+    <p style="text-align:center;font-size:0.8rem;color:rgba(255,255,255,0.55);margin:0 0 22px;">Follow news on the Sound at <a href="https://www.homewaterlis.com/" target="_blank" rel="noopener" style="color:var(--lime);">Home Water</a></p>
+    <div class="ft-bottom">
+      <p>&copy; 2026 Tightlined Conservation Coalition &nbsp;·&nbsp; Lyme, CT 06371 &nbsp;·&nbsp; <a href="tel:2038569750">(203) 856-9750</a></p>
+      <p><a href="mailto:tayloringraham@tightlined.com">tayloringraham@tightlined.com</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/site.js"></script>
+<script data-goatcounter="https://tightlinedslam.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+<!-- Begin Constant Contact Active Forms -->
+<script> var _ctct_m = "7876aa34ed8321f2f1467818a2fc9fb0"; </script>
+<script id="signupScript" src="https://static.ctctcdn.com/js/signup-form-widget/current/signup-form-widget.min.js" async defer></script>
+<!-- End Constant Contact Active Forms -->
+
+</body>
+</html>
