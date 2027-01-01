@@ -1,6 +1,6 @@
 // Old links such as tightlinedslam.com/#results now live on their own pages
 (function () {
-  var moved = {"mission": "mission.html", "fishing": "fishing.html", "rules": "rules.html", "blockparty": "block-party.html", "raffle": "raffle.html", "sponsors": "sponsors.html", "results": "results.html", "register": "register.html"};
+  var moved = {"mission": "mission.html", "fishing": "fishing.html", "rules": "rules.html", "blockparty": "block-party.html", "raffle": "block-party.html", "sponsors": "sponsors.html", "results": "results.html", "register": "register.html"};
   var hash = location.hash.slice(1);
   if (document.getElementById('page-home') && moved[hash]) { location.replace(moved[hash]); return; }
 
